@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ITEM-101",
+    "name": "Industrial Generator 50kW",
+    "category": "Machinery",
+    "price": 12500,
+    "description": "Heavy-duty 50kW diesel generator for industrial backup power.",
+    "condition": "Used - Good",
+    "location": "Texas, USA"
+  },
+  {
+    "id": "ITEM-102",
+    "name": "Dell Optiplex 7080 Desktop",
+    "category": "Office",
+    "price": 450,
+    "description": "Refurbished office desktop, Intel i7, 16GB RAM, 512GB SSD.",
+    "condition": "Refurbished",
+    "location": "California, USA"
+  },
+  {
+    "id": "ITEM-103",
+    "name": "Cisco Catalyst 9300 Switch",
+    "category": "Electronics",
+    "price": 2800,
+    "description": "Enterprise-grade 48-port network switch.",
+    "condition": "New",
+    "location": "New York, USA"
+  },
+  {
+    "id": "ITEM-104",
+    "name": "Steel Storage Rack",
+    "category": "Warehouse",
+    "price": 120,
+    "description": "Heavy duty shelving rack, 4-tier steel construction.",
+    "condition": "Used - Like New",
+    "location": "Ohio, USA"
+  },
+  {
+    "id": "ITEM-105",
+    "name": "Forklift Toyota 8FGU25",
+    "category": "Machinery",
+    "price": 18500,
+    "description": "5000 lb capacity, pneumatic tires, LPG fuel.",
+    "condition": "Used - Good",
+    "location": "Texas, USA"
+  },
+  {
+    "id": "ITEM-106",
+    "name": "Lenovo ThinkPad X1 Carbon",
+    "category": "Office",
+    "price": 950,
+    "description": "Business ultrabook, 14 inch display, Intel i7.",
+    "condition": "Refurbished",
+    "location": "Texas, USA"
+  },
+  {
+    "id": "ITEM-107",
+    "name": "Electric Pallet Jack",
+    "category": "Warehouse",
+    "price": 2500,
+    "description": "4500 lb capacity battery-powered pallet jack.",
+    "condition": "New",
+    "location": "California, USA"
+  },
+  {
+    "id": "ITEM-108",
+    "name": "Sony 4K Professional Display",
+    "category": "Electronics",
+    "price": 1100,
+    "description": "65-inch professional display for conference rooms.",
+    "condition": "New",
+    "location": "Florida, USA"
+  },
+  {
+    "id": "ITEM-109",
+    "name": "Herman Miller Aeron Chair",
+    "category": "Office",
+    "price": 600,
+    "description": "Ergonomic mesh office chair, size B.",
+    "condition": "Used - Good",
+    "location": "New York, USA"
+  },
+  {
+    "id": "ITEM-110",
+    "name": "Air Compressor 80 Gallon",
+    "category": "Machinery",
+    "price": 1750,
+    "description": "Two-stage stationary air compressor, 7.5 HP.",
+    "condition": "New",
+    "location": "Nevada, USA"
+  },
+  {
+    "id": "ITEM-111",
+    "name": "Zebra Thermal Label Printer",
+    "category": "Office",
+    "price": 220,
+    "description": "Direct thermal label printer for shipping labels.",
+    "condition": "Used - Like New",
+    "location": "Ohio, USA"
+  },
+  {
+    "id": "ITEM-112",
+    "name": "Pallet Wrapping Machine",
+    "category": "Warehouse",
+    "price": 3400,
+    "description": "Stretch wrap machine with ramp.",
+    "condition": "Used - Fair",
+    "location": "Texas, USA"
+  },
+  {
+    "id": "ITEM-113",
+    "name": "APC Smart-UPS 3000VA",
+    "category": "Electronics",
+    "price": 850,
+    "description": "Rack-mount uninterruptible power supply.",
+    "condition": "Refurbished",
+    "location": "California, USA"
+  },
+  {
+    "id": "ITEM-114",
+    "name": "Conference Table 10ft",
+    "category": "Office",
+    "price": 900,
+    "description": "Modern modular conference room table, includes power modules.",
+    "condition": "New",
+    "location": "Florida, USA"
+  },
+  {
+    "id": "ITEM-115",
+    "name": "Industrial Floor Scrubber",
+    "category": "Warehouse",
+    "price": 4200,
+    "description": "Ride-on auto floor scrubber for large warehouses.",
+    "condition": "Used - Good",
+    "location": "New York, USA"
+  }
+]
